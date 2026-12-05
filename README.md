@@ -1,4 +1,4 @@
-**# Movie-Correlation-Python-Project**# What Drives Box Office Success? A Correlation Analysis of ~5,400 Films
+**# Movie-Correlation-Python-Project** # What Drives Box Office Success? A Correlation Analysis of ~5,400 Films
 
 ## TL;DR
 
